@@ -19,3 +19,5 @@ This file was created to boil what this whole module does down into one file, so
 This results in this file taking a song ID and a path to the specific song in the music library. It then extracts the low level data from the song. Following that, it analyses the low level data, spits out the high level data, formats it, creates a database connection and transfers the data.
 
 ## Segmented Audio Analysis
+This file was created to have a way of easily creating some testable data that is put out in a .csv file.<br>
+This function takes a file or an entire folder and runs it through the mill of extracting data and spitting out high level data and then formats it to a .csv file. 
