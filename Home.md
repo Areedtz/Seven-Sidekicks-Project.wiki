@@ -16,23 +16,23 @@ The usual flow of data is as follows:
 ## [BPM](BPM)
 
 
-## Classification
+## [Classification](Classification)
 
 
-## Database
+## [Database](Database)
 
 
-## Loudness
+## [Loudness](Loudness)
 
 
-## Rest API
+## [Rest API](Rest API)
 
 
-## Similarity
+## [Similarity](Similarity)
 
 
-## Utilities
+## [Utilities](Utilities)
 
 
-## Video Emotion
+## [Video Emotion](Video Emotion)
 
