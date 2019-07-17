@@ -15,6 +15,7 @@ In practice this means that we have created a profile file that includes all emo
 The module then formats the data and throws it into touples that it returns.
 
 ## API Helper
-
+This file was created to boil what this whole module does down into one file, so the API could call just a single function and then have exactly what it needs done.<br>
+This results in this file taking a song ID and a path to the specific song in the music library. It then extracts the low level data from the song. Following that, it analyses the low level data, spits out the high level data, formats it, creates a database connection and transfers the data.
 
 ## Segmented Audio Analysis
