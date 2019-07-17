@@ -14,10 +14,10 @@ This is quite specific, becuase we removed the choice of analysing the data for 
 In practice this means that we have created a profile file that includes all emotions, that this algorithm is hardcoded to use everytime the function is run.<br>
 The module then formats the data and throws it into touples that it returns.
 
-## API Helper
+## api_helper.py
 This file was created to boil what this whole module does down into one file, so the API could call just a single function and then have exactly what it needs done.<br>
 This results in this file taking a song ID and a path to the specific song in the music library. It then extracts the low level data from the song. Following that, it analyses the low level data, spits out the high level data, formats it, creates a database connection and transfers the data.
 
-## Segmented Audio Analysis
+## segmented_audio_analysis.py
 This file was created to have a way of easily creating some testable data that is put out in a .csv file.<br>
 This function takes a file or an entire folder and runs it through the mill of extracting data and spitting out high level data and then formats it to a .csv file. 
