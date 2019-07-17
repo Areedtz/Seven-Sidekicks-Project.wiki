@@ -25,7 +25,7 @@ The usual flow of data is as follows:
 ## [Loudness](Loudness)
 
 
-## [Rest API](Rest API)
+## [Rest API](Rest_API)
 
 
 ## [Similarity](Similarity)
@@ -34,5 +34,5 @@ The usual flow of data is as follows:
 ## [Utilities](Utilities)
 
 
-## [Video Emotion](Video Emotion)
+## [Video Emotion](Video_Emotion)
 
