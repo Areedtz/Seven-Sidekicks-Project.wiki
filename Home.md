@@ -13,7 +13,7 @@ The usual flow of data is as follows:
 
 # The Modules of the Program
 
-## BPM
+## [BPM](BPM.md)
 
 
 ## Classification
