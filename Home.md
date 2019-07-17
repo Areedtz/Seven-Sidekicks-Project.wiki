@@ -1,5 +1,5 @@
 # Welcome to the Seven-Sidekicks-Project wiki!
-This project has been focused on creating a versatile setup for generating emotion(and music technical) values for audio and video content. This service is setup in Docker and has an API that provides an interface for the program and allows you to make calls to the program with HTTP requests.
+The focus of this project has been creating a versatile setup for generating emotion(and music technical) values for audio and video content. This service is setup in Docker and has an API that provides an interface for the program and allows you to make calls to the program with HTTP requests.
 <br>
 
 The Emotion Features mainly use the framework [Essentia](https://essentia.upf.edu/documentation/index.html). The framework provides a lot of base algorithms just when installing the framework and then you can manually add the functionality of other algorithms too.<br>
