@@ -8,15 +8,15 @@ The framework used to create the baseline for the API is [Flask-RESTPlus](https:
 ## Top API - general_application.py
 This API is there to delegate the work between to the appropriate modules. This means that it has a lot of GETS to get all the types of data you might want from the database, furthermore it has a POST for when you want a song or video analyzed which sends the song to the respective server.
 
-## Our client specific architecture
+# Our client specific architecture
 We decided that running different servers made the most sense as the different services had different requirements for what was needed to boost their performance.
 
-### API Server
+## API Server
 This server is "only" a "delegation of work" server, which means it requires very few ressources. It takes the requests that are sent to it, validates the request, does the requested action and sends an appropriate response.<br>
 
-### Music Analysis Server - music_application.py
+## Music Analysis Server - music_application.py
 This server performs better the more and the stronger cpu cores you give it. This is due to the nature of the framework and how we are analyzing the songs.<br><br>
 This server manages adding songs to the pipeline.
 
-### Video Analysis Server - video_application.py
+## Video Analysis Server - video_application.py
 This server is managing starting the proper functions with the correct pa
