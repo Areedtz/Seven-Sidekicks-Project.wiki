@@ -17,4 +17,15 @@ This makes the general use of the following two Essentia functions quite easy:
 Returns the absolute path to the file you give it.
 
 ## Ressources
+Originally created to contain a non-copywrited song we could have on Github
 
+### Extractors
+The [extractors](https://essentia.upf.edu/documentation/extractors/) are some old extractors no longer on the main Essentia branch but they were the ones that created the correct low-level data for the algorithms we were using. That is why we have a folder of all of them. 
+
+### Models
+These are [pre-trained models](https://essentia.upf.edu/documentation/svm_models/) that the algorithm we use to determine mood uses to determine whether or not something is or is not emitting a certain emotion. These are models trained for Essentia specifically.
+
+### Music
+
+
+### timbre_moods_profle.yaml
