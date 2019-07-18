@@ -32,4 +32,4 @@ This is the profile that the algorithm for analyzing low-level data uses to dete
 This thing opens and reads the projects config file and returns a dictionary with all the data.
 
 ## get_song_id.py
-Uses regex on the filename to isolate the ID of a song
+Uses regex on the filename to isolate the ID of a song.
