@@ -25,7 +25,5 @@ The [extractors](https://essentia.upf.edu/documentation/extractors/) are some ol
 ### Models
 These are [pre-trained models](https://essentia.upf.edu/documentation/svm_models/) that the algorithm we use to determine mood uses to determine whether or not something is or is not emitting a certain emotion. These are models trained for Essentia specifically.
 
-### Music
-
-
 ### timbre_moods_profle.yaml
+This is the profile that the algorithm for analyzing low-level data uses to determine what a mood is defined by. This file can be edited to contain more or less of the emotions / other pre-trained models Essentia offers.
