@@ -27,3 +27,9 @@ These are [pre-trained models](https://essentia.upf.edu/documentation/svm_models
 
 ### timbre_moods_profle.yaml
 This is the profile that the algorithm for analyzing low-level data uses to determine what a mood is defined by. This file can be edited to contain more or less of the emotions / other pre-trained models Essentia offers.
+
+## config_loader.py
+This thing opens and reads the projects config file and returns a dictionary with all the data.
+
+## get_song_id.py
+Uses regex on the filename to isolate the ID of a song
