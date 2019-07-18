@@ -1,4 +1,4 @@
-# Welcome to the Seven-Sidekicks-Project wiki!
+# Welcome to the Seven-Sidekicks-Project's wiki!
 The focus of this project has been creating a versatile setup for generating emotion(and music technical) values for audio and video content. This service is setup in Docker and has an API that provides an interface for the program and allows you to make calls to the program with HTTP requests.
 <br>
 
