@@ -3,5 +3,20 @@ The Rest API is the bread and butter of the whole project. This is the interface
 This gives the possibility of having the client send requests to a constantly running URL that will then validate the request, start the action if valid and then answer with an appropriate response.
 
 # How it works
-The framework used to create the baseline for the API is [Flask-RESTPlus](https://flask-restplus.readthedocs.io/en/stable/). This was the framework we found the easiest to implement and it comes with an automatic SwaggerUI setup, which is great for testing.<br><br>
+The framework used to create the baseline for the API is [Flask-RESTPlus](https://flask-restplus.readthedocs.io/en/stable/). This was the framework we found the easiest to implement and it comes with an automatic [SwaggerUI](https://swagger.io/tools/swagger-ui/) setup, which is great for testing.<br><br>
 
+## Top API - general_application.py
+This API is there to delegate the work between to the appropriate modules. This means that it has a lot of GETS to get all the types of data you might want from the database, furthermore it has a POST for when you want a song or video analyzed which sends the song to the respective server.
+
+## Our client specific architecture
+We decided that running different servers made the most sense as the different services had different requirements for what was needed to boost their performance.
+
+### API Server
+This server is "only" a "delegation of work" server, which means it requires very few ressources. It takes the requests that are sent to it, validates the request, does the requested action and sends an appropriate response.<br>
+
+### Music Analysis Server - music_application.py
+This server performs better the more and the stronger cpu cores you give it. This is due to the nature of the framework and how we are analyzing the songs.<br><br>
+This server manages adding songs to the pipeline.
+
+### Video Analysis Server - video_application.py
+This server is managing starting the proper functions with the correct pa
